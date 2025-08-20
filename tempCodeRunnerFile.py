@@ -1,0 +1,1 @@
+ck.set_default_color_theme("dark-blue")
