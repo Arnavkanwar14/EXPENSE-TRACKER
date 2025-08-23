@@ -1,17 +1,4 @@
-I took a look at your **EXPENSE-TRACKER** repository. From the file list, here's what I gathered:
 
-* `billsplitterdata.txt`
-* `example.py`
-* `expensetracker.py`
-* `tempCodeRunnerFile.py`
-* `transactiondata.txt`
-* `ui.py`
-
-While there's no description or README present, the filenames suggest a Python-based expense tracking tool—possibly with both command-line and a user interface, and files for handling transactions or splitting bills.
-
-Let me draft a polished `README.md` template for you! You can fill in specific details like setup commands, usage examples, screenshots, etc.
-
----
 
 # Expense Tracker
 
